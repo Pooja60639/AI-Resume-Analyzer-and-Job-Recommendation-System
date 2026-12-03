@@ -1,0 +1,17 @@
+Upload PDF/DOCX resume
+        |
+Validate file type and 5 MB size
+        |
+Extract text in memory
+        |
+Normalize text; detect technical skills
+        |
+Load job roles from CSV
+        |
+TF-IDF cosine similarity + required skill coverage
+        |
+Rank roles / select top three
+        |
+Show target-role gaps + four-week roadmap
+        |
+Streamlit dashboard / download JSON report

@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+reports/*
+!reports/.gitkeep
+sample_resumes/private_*
+
+venv/

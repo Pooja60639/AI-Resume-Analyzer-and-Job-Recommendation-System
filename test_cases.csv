@@ -1,0 +1,4 @@
+Test resume,Expected top role,Actual top role,Status,Comments
+Data Analyst,Data Analyst,Not run,Pending,Run unit tests and verify dashboard manually
+Machine Learning Engineer,Machine Learning Engineer,Not run,Pending,Run unit tests and verify dashboard manually
+NLP Engineer,NLP Engineer,Not run,Pending,Run unit tests and verify dashboard manually

@@ -1,0 +1,48 @@
+skill,category,aliases
+Python,Programming,
+SQL,Programming,
+Java,Programming,
+JavaScript,Programming,
+C++,Programming,c++
+C#,Programming,c#
+HTML,Programming,
+CSS,Programming,
+R,Programming,
+TypeScript,Programming,
+Excel,Data,
+Pandas,Data,
+NumPy,Data,numpy
+Power BI,Data,powerbi
+Tableau,Data,
+Matplotlib,Data,
+Statistics,Data,
+Machine Learning,AI and ML,machine learning|ml
+Deep Learning,AI and ML,
+scikit-learn,AI and ML,scikit learn|sklearn
+TensorFlow,AI and ML,
+PyTorch,AI and ML,
+NLP,AI and ML,natural language processing
+Transformers,AI and ML,
+Hugging Face,AI and ML,
+LLM,AI and ML,large language model|llms
+RAG,AI and ML,retrieval augmented generation
+CNN,AI and ML,convolutional neural network|cnns
+OpenCV,AI and ML,
+YOLO,AI and ML,
+MLflow,AI and ML,
+FastAPI,Web and APIs,
+Flask,Web and APIs,
+Streamlit,Web and APIs,
+REST API,Web and APIs,rest api|restful api|rest apis
+Django,Web and APIs,
+Docker,Cloud and Tools,
+Git,Cloud and Tools,
+GitHub,Cloud and Tools,
+AWS,Cloud and Tools,
+Azure,Cloud and Tools,
+GCP,Cloud and Tools,google cloud platform
+Linux,Cloud and Tools,
+PostgreSQL,Cloud and Tools,
+MySQL,Cloud and Tools,
+SQLite,Cloud and Tools,
+Kubernetes,Cloud and Tools,
